@@ -6,9 +6,9 @@
 
 SL. No. | Subsystem
 -- | --
-1 | Gear Mechanism
+1 | pulley Mechanism
 2 | Linkage Mechanism
-3 | Crane system
+
 
 <br/>
 
