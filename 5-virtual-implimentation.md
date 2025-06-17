@@ -3,13 +3,12 @@
 
 
  # 2. Circuit Diagram 
-[circuit Digram.docx](https://github.com/user-attachments/files/20761458/circuit.Digram.docx)
+![c](https://github.com/user-attachments/assets/2c7db3c4-07b4-4bb4-9452-fe277d1670a8)
 
  # 3.Flow chart
 
  # 4.Bill of materials
-[Bill Material.docx](https://github.com/user-attachments/files/20761716/Bill.Material.docx)
-
+![bill](https://github.com/user-attachments/assets/748f0aab-a4b7-44da-a3f8-a60d47972012)
  # 5. mechanism and resource specification
  WE use linkage and Pulley mechanism
 
@@ -20,9 +19,7 @@
 
 
  # 6.3D model
-[final model.docx](https://github.com/user-attachments/files/20761792/final.model.docx)
-
-
+![3d](https://github.com/user-attachments/assets/888c38d6-2642-4c6c-8998-46e7636e485e)
   
  
  
