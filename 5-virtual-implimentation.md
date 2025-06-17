@@ -1,5 +1,5 @@
- # 1. 3D Modeling 
-[3d parts.docx](https://github.com/user-attachments/files/20761649/3d.parts.docx)
+ # 1. 3D Modeling
+![3d](https://github.com/user-attachments/assets/9d17cc9c-6bf6-463d-97f5-d2476d7fb053)
 
 
  # 2. Circuit Diagram 
