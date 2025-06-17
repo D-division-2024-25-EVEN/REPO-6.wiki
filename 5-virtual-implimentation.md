@@ -14,7 +14,7 @@
 
 |Actuator| Qty| Torque[kg-cm]|Rpm| Current| Adapter[v . A]|
 |--|--|--|--|--|--|
-|DC|2|12|30|300|
+|DC|2|12|30|300|12|
 |Stepper|1|2.5|step-1.8|240|5v|
 
 
