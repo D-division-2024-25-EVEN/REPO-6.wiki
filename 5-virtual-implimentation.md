@@ -6,7 +6,7 @@
 ![c](https://github.com/user-attachments/assets/2c7db3c4-07b4-4bb4-9452-fe277d1670a8)
 
  # 3.Flow chart
-
+![.](https://github.com/user-attachments/assets/39240f2d-c2bf-47d2-b8ba-0519050e9822)
  # 4.Bill of materials
 ![bill](https://github.com/user-attachments/assets/748f0aab-a4b7-44da-a3f8-a60d47972012)
  # 5. mechanism and resource specification
